@@ -1,0 +1,356 @@
+{
+  "walletDetails": [
+    {
+      "walletId": "1",
+      "walletName": "Personal Wallet",
+      "walletBalance": 1500.00,
+      "walletCurrency": "USD",
+      "transactions": [
+        {
+          "id": "1",
+          "date": "2026-07-01",
+          "description": "Payment",
+          "amount": -150.25,
+          "type": "debit",
+          "balance": 1200.00
+        },
+        {
+          "id": "2",
+          "date": "2026-07-04",
+          "description": "Deposit",
+          "amount": 3000.00,
+          "type": "credit",
+          "balance": 4200.00
+        },
+        {
+          "id": "3",
+          "date": "2026-07-10",
+          "description": "Payment",
+          "amount": -75.50,
+          "type": "debit",
+          "balance": 4124.50
+        },
+        {
+          "id": "4",
+          "date": "2026-07-12",
+          "description": "Payment",
+          "amount": -350.00,
+          "type": "debit",
+          "balance": 3774.50
+        },
+        {
+          "id": "5",
+          "date": "2026-07-14",
+          "description": "Deposit",
+          "amount": 750.00,
+          "type": "credit",
+          "balance": 4524.50
+        },
+        {
+          "id": "6",
+          "date": "2026-07-20",
+          "description": "Payment",
+          "amount": -125.50,
+          "type": "debit",
+          "balance": 4399.00
+        },
+        {
+          "id": "7",
+          "date": "2026-07-21",
+          "description": "Payment",
+          "amount": -299.00,
+          "type": "debit",
+          "balance": 4100.00
+        },
+        {
+          "id": "8",
+          "date": "2026-07-22",
+          "description": "Deposit",
+          "amount": 500.00,
+          "type": "credit",
+          "balance": 4600.00
+        },
+        {
+          "id": "9",
+          "date": "2026-07-25",
+          "description": "Payment",
+          "amount": -600.00,
+          "type": "debit",
+          "balance": 4000.00
+        },
+        {
+          "id": "10",
+          "date": "2026-08-07",
+          "description": "Payment",
+          "amount": -2500.00,
+          "type": "debit",
+          "balance": 1500.00
+        }
+      ]
+    },
+    {
+      "walletId": "2",
+      "walletName": "USD Wallet",
+      "walletBalance": 12450.00,
+      "walletCurrency": "USD",
+      "transactions": [
+        {
+          "id": "1",
+          "date": "2026-07-04",
+          "description": "Payment",
+          "amount": -250.00,
+          "type": "debit",
+          "balance": 10200.00
+        },
+        {
+          "id": "2",
+          "date": "2026-07-05",
+          "description": "Deposit",
+          "amount": 3500.00,
+          "type": "credit",
+          "balance": 13700.00
+        },
+        {
+          "id": "3",
+          "date": "2026-07-10",
+          "description": "Payment",
+          "amount": -450.75,
+          "type": "debit",
+          "balance": 13249.25
+        },
+        {
+          "id": "4",
+          "date": "2026-07-15",
+          "description": "Payment",
+          "amount": -325.50,
+          "type": "debit",
+          "balance": 12923.75
+        },
+        {
+          "id": "5",
+          "date": "2026-07-20",
+          "description": "Deposit",
+          "amount": 1200.00,
+          "type": "credit",
+          "balance": 14123.75
+        },
+        {
+          "id": "6",
+          "date": "2026-07-25",
+          "description": "Payment",
+          "amount": -175.25,
+          "type": "debit",
+          "balance": 13948.50
+        },
+        {
+          "id": "7",
+          "date": "2026-07-30",
+          "description": "Payment",
+          "amount": -298.50,
+          "type": "debit",
+          "balance": 13650.00
+        },
+        {
+          "id": "8",
+          "date": "2026-07-31",
+          "description": "Deposit",
+          "amount": 750.00,
+          "type": "credit",
+          "balance": 14400.00
+        },
+        {
+          "id": "9",
+          "date": "2026-08-04",
+          "description": "Payment",
+          "amount": -450.00,
+          "type": "debit",
+          "balance": 13950.00
+        },
+        {
+          "id": "10",
+          "date": "2024-08-06",
+          "description": "Payment",
+          "amount": -1500.00,
+          "type": "debit",
+          "balance": 12450.00
+        }
+      ]
+    },
+    {
+      "walletId": "3",
+      "walletName": "Euro Account",
+      "walletBalance": 4820.00,
+      "walletCurrency": "EUR",
+      "transactions": [
+        {
+          "id": "1",
+          "date": "2026-07-04",
+          "description": "Payment",
+          "amount": -150.25,
+          "type": "debit",
+          "balance": 3320.25
+        },
+        {
+          "id": "2",
+          "date": "2026-07-08",
+          "description": "Deposit",
+          "amount": 3000.00,
+          "type": "credit",
+          "balance": 6320.25
+        },
+        {
+          "id": "3",
+          "date": "2026-07-10",
+          "description": "Payment",
+          "amount": -75.50,
+          "type": "debit",
+          "balance": 6244.75
+        },
+        {
+          "id": "4",
+          "date": "2026-07-13",
+          "description": "Payment",
+          "amount": -120.00,
+          "type": "debit",
+          "balance": 6124.75
+        },
+        {
+          "id": "5",
+          "date": "2026-07-20",
+          "description": "Deposit",
+          "amount": 850.00,
+          "type": "credit",
+          "balance": 6974.75
+        },
+        {
+          "id": "6",
+          "date": "2026-07-24",
+          "description": "Payment",
+          "amount": -200.75,
+          "type": "debit",
+          "balance": 6774.00
+        },
+        {
+          "id": "7",
+          "date": "2026-07-31",
+          "description": "Payment",
+          "amount": -95.00,
+          "type": "debit",
+          "balance": 6679.00
+        },
+        {
+          "id": "8",
+          "date": "2026-08-01",
+          "description": "Deposit",
+          "amount": 500.00,
+          "type": "credit",
+          "balance": 7179.00
+        },
+        {
+          "id": "9",
+          "date": "2026-08-05",
+          "description": "Payment",
+          "amount": -159.00,
+          "type": "debit",
+          "balance": 7020.00
+        },
+        {
+          "id": "10",
+          "date": "2026-08-08",
+          "description": "Payment",
+          "amount": -2200.00,
+          "type": "debit",
+          "balance": 4820.00
+        }
+      ]
+    },
+    {
+      "walletId": "4",
+      "walletName": "GB Account",
+      "walletBalance": 8250.00,
+      "walletCurrency": "GBP",
+      "transactions": [
+        {
+          "id": "1",
+          "date": "2026-07-04",
+          "description": "Payment",
+          "amount": -325.50,
+          "type": "debit",
+          "balance": 7924.50
+        },
+        {
+          "id": "2",
+          "date": "2026-07-07",
+          "description": "Deposit",
+          "amount": 6500.00,
+          "type": "credit",
+          "balance": 14424.50
+        },
+        {
+          "id": "3",
+          "date": "2026-07-09",
+          "description": "Payment",
+          "amount": -450.75,
+          "type": "debit",
+          "balance": 13973.75
+        },
+        {
+          "id": "4",
+          "date": "2026-07-10",
+          "description": "Payment",
+          "amount": -185.00,
+          "type": "debit",
+          "balance": 13788.75
+        },
+        {
+          "id": "5",
+          "date": "2026-07-13",
+          "description": "Deposit",
+          "amount": 1250.00,
+          "type": "credit",
+          "balance": 15038.75
+        },
+        {
+          "id": "6",
+          "date": "2026-07-16",
+          "description": "Payment",
+          "amount": -299.00,
+          "type": "debit",
+          "balance": 14739.75
+        },
+        {
+          "id": "7",
+          "date": "2026-07-19",
+          "description": "Payment",
+          "amount": -210.50,
+          "type": "debit",
+          "balance": 14529.25
+        },
+        {
+          "id": "8",
+          "date": "2026-07-22",
+          "description": "Deposit",
+          "amount": 1000.00,
+          "type": "credit",
+          "balance": 15529.25
+        },
+        {
+          "id": "9",
+          "date": "2026-07-26",
+          "description": "Payment",
+          "amount": -375.25,
+          "type": "debit",
+          "balance": 15154.00
+        },
+        {
+          "id": "10",
+          "date": "2026-08-03",
+          "description": "Payment",
+          "amount": -150.00,
+          "type": "debit",
+          "balance": 15004.00
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "wallets" : [
+    {
+      "walletId": "1",
+      "walletName": "Personal Wallet",
+      "walletBalance": 1500.00,
+      "walletCurrency": "USD"
+    },
+    {
+      "walletId": "2",
+      "walletName": "USD Wallet",
+      "walletBalance": 12450.00,
+      "walletCurrency": "USD"
+    },
+    {
+      "walletId": "3",
+      "walletName": "Euro Account",
+      "walletBalance": 4820.00,
+      "walletCurrency": "EUR"
+    },
+    {
+      "walletId": "4",
+      "walletName": "GB Account",
+      "walletBalance": 8250.00,
+      "walletCurrency": "GBP"
+    }
+  ]
+}
